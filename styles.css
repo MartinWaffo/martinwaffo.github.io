@@ -93,3 +93,25 @@ h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.035em;line-height:1.1;margi
 .service-list li strong{color:#173d5a;font-size:.94rem}
 .service-list li span{color:#526676;font-size:.87rem;line-height:1.5}
 @media(max-width:650px){.service-grid{grid-template-columns:1fr}}
+
+/* ASONAM award photo — intentionally uses the site's existing editorial palette. */
+.award-feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(210px,310px) minmax(0,1fr);gap:30px;align-items:center;padding:20px}
+.award-photo-link{display:block;position:relative;overflow:hidden;border-radius:14px;background:#f0f3f5;border:1px solid var(--line);text-decoration:none}
+.award-photo-link img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;transition:transform .2s ease}
+.award-photo-link:hover img,.award-photo-link:focus-visible img{transform:scale(1.015)}
+.award-photo-action{display:block;padding:10px 12px;color:#164864;background:#f4f8fa;font-size:.81rem;font-weight:750;text-align:center}
+.award-feature-copy{padding:10px 8px 10px 0}
+.award-feature-copy h3{font-size:clamp(1.3rem,2.1vw,1.9rem);color:var(--blue);line-height:1.26;margin:11px 0 14px}
+.award-feature-copy p{line-height:1.7;margin:12px 0;color:#465f70}
+.award-feature-copy .award-authors{font-size:.87rem;color:#63788a}
+.award-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.award-actions a{font-size:.9rem;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:750px){.award-feature{grid-template-columns:1fr;gap:15px}.award-photo-link{max-width:400px;margin:0 auto;width:100%}.award-feature-copy{padding:6px}}
+@media(prefers-reduced-motion:reduce){.award-photo-link img{transition:none}.award-photo-link:hover img,.award-photo-link:focus-visible img{transform:none}}
+
+/* Research repositories: keep the original visual language and responsive card layout. */
+.resource-intro{max-width:760px;color:#4d6272;line-height:1.75}
+.resource-card{display:flex;flex-direction:column;align-items:flex-start}
+.resource-card p{flex:1;line-height:1.65}
+.resource-action{display:inline-flex;margin-top:22px;font-size:.88rem;font-weight:800;text-decoration:none;color:var(--blue)}
+.resource-action:hover,.resource-action:focus-visible{text-decoration:underline}
